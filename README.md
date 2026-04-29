@@ -196,7 +196,6 @@ Includes:
 
 * Designed for one-time telecom gateway migration
 * Safe to rerun (idempotent)
-* No API layer required
 
 ---
 
