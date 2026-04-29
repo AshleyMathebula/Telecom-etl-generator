@@ -1,0 +1,27 @@
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+venv/
+
+# Environment variables
+.env
+
+# Excel data (sensitive / large)
+data/*.xlsx
+
+# IDE/editor
+.idea/
+.vscode/
+
+# Logs and output
+logs/
+output/
+
+# System files
+.DS_Store
+Thumbs.db
