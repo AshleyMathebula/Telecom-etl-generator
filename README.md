@@ -1,4 +1,4 @@
-# 🚀 Telecom ETL Tool (PostgreSQL + Excel Migration)
+# 🚀 Telecom ETL Tool
 
 ## 📌 Overview
 
